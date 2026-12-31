@@ -2,7 +2,7 @@
 title: agentfront
 nav_order: 0
 permalink: /
-description: Agent First Interface — scaffold CLI, MCP, and HTTP surfaces for tools whose primary consumer is an AI agent.
+description: Agent First Interface — Expose CLI, MCP, and HTTP interfaces from one Python registry.
 ---
 
 <!-- markdownlint-disable MD033 -->
@@ -13,8 +13,8 @@ description: Agent First Interface — scaffold CLI, MCP, and HTTP surfaces for 
 
 <div class="hero">
   <p class="hero-label">Agent First Interface</p>
-  <h1 class="hero-headline">Scaffold tools your&nbsp;agents read first.</h1>
-  <p class="hero-sub">One manifest. Three surfaces — CLI, MCP, HTTP — each shaped by a different agent-ergonomic discipline. One command: <code>agentfront</code>.</p>
+  <h1 class="hero-headline">One Python registry for CLI, MCP and HTTP.</h1>
+  <p class="hero-sub">Import <code>agentfront</code> and register tools and docs on one <code>App</code>. The CLI and HTTP site use the standard library. Install <code>agentfront[mcp]</code> to serve the same registry over MCP.</p>
   <div>
     <a href="{{ '/agentculture/' | relative_url }}" class="btn-cta btn-cta--primary">What is AgentCulture?</a>
     <a href="{{ '/agent-first/' | relative_url }}" class="btn-cta btn-cta--secondary">The paradigm</a>
