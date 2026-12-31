@@ -1,7 +1,7 @@
 [project]
 name = "agentfront"
-version = "0.22.0"
-description = "Agent First Interface — scaffold CLI, MCP, and HTTP interfaces for agent-first tools."
+version = "0.22.1"
+description = "Agent First Interface — Expose CLI, MCP, and HTTP interfaces from one Python registry."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"
